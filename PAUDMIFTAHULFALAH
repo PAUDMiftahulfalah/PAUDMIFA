@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website resmi PAUD Miftahul Falah">
+  <title>PAUD Miftahul Falah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#beranda" class="brand">
+        <img src="logo-paud.png" alt="Logo PAUD Miftahul Falah">
+        <div>
+          <strong>PAUD Miftahul Falah</strong>
+          <span>Pendidikan Anak Usia Dini</span>
+        </div>
+      </a>
+      <button class="menu-toggle" aria-label="Buka menu">☰</button>
+      <nav class="nav-menu">
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil</a>
+        <a href="#program">Program</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#informasi">Informasi</a>
+        <a href="#ppdb">PPDB</a>
+        <a href="#kontak">Kontak</a>
+        <a href="admin.html" class="admin-link">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Selamat Datang</p>
+          <h1 id="heroTitle">PAUD Miftahul Falah</h1>
+          <p id="heroSubtitle" class="hero-subtitle">Membentuk Generasi yang Sehat, Cerdas, Ceria, dan Berakhlak Mulia.</p>
+          <p id="heroDescription" class="hero-description">Kami berkomitmen memberikan pendidikan terbaik untuk tumbuh kembang anak melalui pembelajaran yang menyenangkan dan bermakna.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#profil">Profil Sekolah</a>
+            <a class="btn btn-yellow" href="#program">Program Kami</a>
+            <a class="btn btn-outline" href="#kontak">Kontak Kami</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="sun">☀</div>
+          <div class="cloud cloud-a"></div>
+          <div class="cloud cloud-b"></div>
+          <div class="child-card">
+            <div class="emoji-row">👧🏻 🧒🏻 👧🏻</div>
+            <div class="blocks"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="book">📚</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container feature-grid">
+        <div class="feature"><span>👨‍👩‍👧</span><div><b>Lingkungan Aman</b><small>Nyaman dan menyenangkan</small></div></div>
+        <div class="feature"><span>⭐</span><div><b>Guru Profesional</b><small>Berpengalaman dan berdedikasi</small></div></div>
+        <div class="feature"><span>📖</span><div><b>Pembelajaran Menyenangkan</b><small>Bermain sambil belajar</small></div></div>
+        <div class="feature"><span>🌙</span><div><b>Karakter Islami</b><small>Nilai Islam sejak dini</small></div></div>
+      </div>
+    </section>
+
+    <section id="profil" class="section">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">Tentang Kami</p>
+          <h2 id="profileTitle">Mendidik dengan Hati, Tumbuh dengan Ceria</h2>
+          <p id="profileText">PAUD Miftahul Falah hadir sebagai lingkungan belajar yang aman, hangat, dan menyenangkan untuk mendukung perkembangan anak usia dini secara utuh.</p>
+          <div class="vision-card">
+            <b>Visi</b>
+            <p id="visionText">Menjadi lembaga PAUD yang unggul dalam membentuk anak yang sehat, cerdas, ceria, mandiri, dan berakhlak mulia.</p>
+          </div>
+        </div>
+        <div class="info-panel">
+          <h3>Nilai Pendidikan</h3>
+          <ul>
+            <li>Belajar melalui bermain</li>
+            <li>Pengembangan karakter dan akhlak</li>
+            <li>Kreativitas dan kemandirian</li>
+            <li>Perkembangan sosial dan emosional</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="program" class="section section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Program Unggulan</p>
+          <h2 id="programTitle">Belajar, Bermain, dan Berkembang</h2>
+          <p id="programIntro">Program dirancang untuk mengembangkan seluruh potensi anak secara bertahap dan menyenangkan.</p>
+        </div>
+        <div id="programGrid" class="cards"></div>
+      </div>
+    </section>
+
+    <section id="galeri" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Galeri</p>
+          <h2>Kegiatan Anak</h2>
+          <p>Ruang untuk berbagi cerita dan momen kegiatan di PAUD Miftahul Falah.</p>
+        </div>
+        <div id="galleryGrid" class="gallery"></div>
+      </div>
+    </section>
+
+    <section id="informasi" class="section section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Informasi</p>
+          <h2>Berita & Pengumuman</h2>
+        </div>
+        <div id="newsGrid" class="news-grid"></div>
+      </div>
+    </section>
+
+    <section id="ppdb" class="section ppdb">
+      <div class="container ppdb-inner">
+        <div>
+          <p class="eyebrow">Penerimaan Peserta Didik Baru</p>
+          <h2 id="ppdbTitle">PPDB PAUD Miftahul Falah</h2>
+          <p id="ppdbText">Informasi pendaftaran dapat diperbarui melalui halaman Admin. Silakan hubungi sekolah untuk informasi terbaru.</p>
+        </div>
+        <a id="ppdbButton" class="btn btn-yellow" href="#kontak">Informasi Pendaftaran</a>
+      </div>
+    </section>
+
+    <section id="kontak" class="section">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Hubungi Kami</p>
+          <h2>Informasi Kontak</h2>
+          <div class="contact-list">
+            <p><b>Alamat</b><span id="address">Alamat PAUD Miftahul Falah</span></p>
+            <p><b>WhatsApp</b><span id="phone">08xxxxxxxxxx</span></p>
+            <p><b>Email</b><span id="email">info@paudmiftahulfalah.sch.id</span></p>
+          </div>
+        </div>
+        <div class="map-placeholder">
+          <div>📍</div>
+          <h3>Lokasi Sekolah</h3>
+          <p id="mapText">Tambahkan tautan Google Maps melalui halaman Admin.</p>
+          <a id="mapLink" class="btn btn-primary" href="#" target="_blank" rel="noopener">Buka Google Maps</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><b>PAUD Miftahul Falah</b><span>Pendidikan Anak Usia Dini</span></div>
+      <p>© <span id="year"></span> PAUD Miftahul Falah. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <a id="waFloat" class="wa-float" href="#" target="_blank" rel="noopener">💬 <span>Hubungi Kami</span></a>
+  <script src="script.js"></script>
+</body>
+</html>
